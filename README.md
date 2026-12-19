@@ -12,6 +12,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0179-largest-number) |
 | [0494-target-sum](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0494-target-sum) |
@@ -57,6 +58,7 @@
 |  |
 | ------- |
 | [0018-4sum](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0047-permutations-ii) |
 | [0088-merge-sorted-array](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0179-largest-number) |
 ## Binary Search
@@ -86,6 +88,7 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0047-permutations-ii) |
 | [0494-target-sum](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0494-target-sum) |
 ## Knapsack Problem
 |  |
