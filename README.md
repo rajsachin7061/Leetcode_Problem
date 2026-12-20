@@ -9,6 +9,7 @@
 | [0014-longest-common-prefix](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0014-longest-common-prefix) |
 | [0018-4sum](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0031-next-permutation) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0046-permutations) |
@@ -39,6 +40,7 @@
 | [0005-longest-palindromic-substring](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0005-longest-palindromic-substring) |
 | [0018-4sum](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0027-remove-element) |
+| [0031-next-permutation](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/rajsachin7061/Leetcode_Problem/tree/master/0088-merge-sorted-array) |
 ## Dynamic Programming
 |  |
